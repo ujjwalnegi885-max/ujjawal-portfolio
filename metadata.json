@@ -1,0 +1,6 @@
+{
+  "name": "Kino Cut — Independent Video Editor & Filmmaker",
+  "description": "A cinematic video portfolio, multi-ratio showreel gallery, live inline editor, and private Admin Studio for an independent video editor, filmmaker, and motion designer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
